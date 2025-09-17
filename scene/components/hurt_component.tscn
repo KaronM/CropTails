@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://d2vs3x6ioxvvs"]
+
+[ext_resource type="Script" uid="uid://cibkqx6bsqmwj" path="res://scene/components/hurt_component.gd" id="1_68546"]
+
+[node name="HurtComponent" type="Area2D"]
+script = ExtResource("1_68546")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
